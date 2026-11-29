@@ -1,61 +1,299 @@
 <!doctype html>
-<html lang="ar" dir="rtl"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
-<title>مركز الشروق للدعاية والإعلان</title><meta name="description" content="مركز الشروق للدعاية والإعلان - طباعة، ليزر، هدايا، وأكتر"/>
-<style>html,body{background:#f4efec;margin:0}.sr-slider{overflow:hidden;padding:12px 0;background:rgba(255,255,255,.65);border-bottom:1px solid #e3d8bd}.sr-slider-track{display:flex;gap:10px;width:max-content;animation:sr-slide 45s linear infinite}.sr-slider:hover .sr-slider-track{animation-play-state:paused}.sr-slider-track img{width:110px;height:110px;object-fit:cover;border-radius:14px;border:1px solid #e8dfc8;box-shadow:0 2px 8px rgba(31,84,80,.10)}@media (min-width:640px){.sr-slider-track img{width:150px;height:150px}}@keyframes sr-slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}.sr-promo{margin:8px 0 0;font-size:12.5px;font-weight:700;color:#b08c3e;text-align:center}.sr-topbanner{padding:12px 12px 0}.sr-topbanner-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory}.sr-topbanner-slide{position:relative;flex:0 0 100%;scroll-snap-align:center;border-radius:18px;overflow:hidden;border:1px solid #e8dfc8;box-shadow:0 4px 16px rgba(31,84,80,.12)}.sr-topbanner-slide img{width:100%;height:260px;object-fit:contain;background:#fcf2e6;display:block}.sr-topbanner-text{position:absolute;inset-inline:0;bottom:0;padding:28px 18px 14px;background:linear-gradient(to top,rgba(0,0,0,.62),transparent);color:#fff}.sr-topbanner-text h2{margin:0 0 4px;font-size:22px}.sr-topbanner-text p{margin:0;font-size:14px}@media (min-width:640px){.sr-topbanner-slide img{height:340px}}</style>  <link rel="icon" type="image/png" href="data:image/png;base64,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"/><script src="./logo-data.js"></script><script src="./extra-photos.js"></script><script src="./photos-a.js"></script><script src="./photos-b.js"></script><script src="./photos-c.js"></script><script src="./photos-d.js"></script><script src="./photos-e.js"></script><script src="./photos-f.js"></script><script src="./photos-g.js"></script><script src="./photos-h.js"></script><script src="./photos-i.js"></script><script src="./photos-k.js"></script><script src="./photos-l.js"></script><script src="./photos-m.js"></script><script src="./photos-n.js"></script><script src="./photos-o.js"></script><script src="./photos-j.js"></script><script src="./photos-p.js"></script><script src="./photos-q.js"></script><script src="./photos-r.js"></script><script src="./photos-s.js"></script><script src="./photos-t.js"></script><script src="./photos-u.js"></script><script src="./photos-v.js"></script><script src="./photos-w.js"></script><script type="module" crossorigin src="./index-B-MQePTT.js?v=footercredit1"></script>
-  <link rel="stylesheet" crossorigin href="./index-CInHv7Le.css?v=footercredit2">
-  <link rel="stylesheet" href="./theme.css">
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مركز الشروق للدعاية والإعلان | البيت لكل ما هو مطبوع — الفيوم</title>
+<meta name="description" content="مركز الشروق للدعاية والإعلان في الفيوم: مجات هدايا، دروع تكريم، منتجات خشب وفايبر ليزر، أجندات 2027، طباعة ولوحات إعلانية. اطلب من الموقع على واتساب.">
+<meta name="theme-color" content="#1f5450">
+<link rel="canonical" href="https://alshorouk-center.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="مركز الشروق للدعاية والإعلان">
+<meta property="og:title" content="مركز الشروق للدعاية والإعلان — البيت لكل ما هو مطبوع">
+<meta property="og:description" content="مجات، دروع، منتجات خشب وفايبر ليزر، أجندات 2027، وخدمات طباعة في الفيوم. اطلب من الموقع على واتساب.">
+<meta property="og:url" content="https://alshorouk-center.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./theme.css">
+<link rel="stylesheet" href="./app.css">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"مركز الشروق للدعاية والإعلان","slogan":"البيت لكل ما هو مطبوع","url":"https://alshorouk-center.github.io/","telephone":"+201000807171","image":"https://alshorouk-center.github.io/p49bfe3cd-Dfq6lwZo.jpg","address":{"@type":"PostalAddress","streetAddress":"٩ شارع المشير أحمد إسماعيل، منشية البكري","addressLocality":"الفيوم","addressCountry":"EG"},"areaServed":"الفيوم","sameAs":["https://www.facebook.com/AlshorokCenter1515","https://www.instagram.com/alshrwq.centre/"],"priceRange":"50-400 ج.م"}
+</script>
+<script src="./logo-data.js"></script>
+<script src="./extra-photos.js"></script>
+<script src="./photos-a.js"></script>
+<script src="./photos-b.js"></script>
+<script src="./photos-c.js"></script>
+<script src="./photos-d.js"></script>
+<script src="./photos-e.js"></script>
+<script src="./photos-f.js"></script>
+<script src="./photos-g.js"></script>
+<script src="./photos-h.js"></script>
+<script src="./photos-i.js"></script>
+<script src="./photos-k.js"></script>
+<script src="./photos-l.js"></script>
+<script src="./photos-m.js"></script>
+<script src="./photos-n.js"></script>
+<script src="./photos-o.js"></script>
+<script src="./photos-j.js"></script>
+<script src="./photos-p.js"></script>
+<script src="./photos-q.js"></script>
+<script src="./photos-r.js"></script>
+<script src="./photos-s.js"></script>
+<script src="./photos-t.js"></script>
+<script src="./photos-u.js"></script>
+<script src="./photos-v.js"></script>
+<script src="./photos-w.js"></script>
+<script src="./products-data.js"></script>
 </head>
-<body><div id="root"></div><script>
-window.SHOROUK_GALLERY=[
-{id:'gal1',name:'سحابة خشب باسم وتاج دهبي'},
-{id:'gal2',name:'كوب أزرق حفر باسم'},
-{id:'gal3',name:'مج ديجيتال أحمر باسم Rawan'},
-{id:'gal4',name:'محفظة بني باسم Ibrahim'},
-{id:'gal5',name:'محفظة سوداء باسم أحمد'},
-{id:'gal6',name:'مج مطبوع بشعار نادي'},
-{id:'gal7',name:'مج ديجيتال أسود بفراشات'},
-{id:'gal8',name:'ترمس أسود بشعار مدرسة'},
-{id:'gal9',name:'طقم ترمس أزرق بأكواب محفورة'}
-];
-function shoroukExtras(){
- var hero=document.querySelector('.sr-hero');
- if(hero&&!document.getElementById('srSliderTop')){
-  var keys=['s1','s2','s3','g1','g2','g3','g4','g5','t1','g6','w1','w2','w3','g5b'];
-  var P=window.SHOROUK_PHOTOS||{};
-  var d=document.createElement('div');d.className='sr-slider';d.dir='ltr';d.id='srSliderTop';d.setAttribute('aria-label','صور المنتجات');
-  d.innerHTML='<div class="sr-slider-track">'+keys.concat(keys).map(function(k){return P[k]?'<img src="'+P[k]+'" alt="" loading="lazy">':''}).join('')+'</div>';
-  hero.parentNode.insertBefore(d,hero.nextSibling);
- }
- var sec=document.getElementById('sec-gallery');
- if(sec&&!sec.dataset.filled){
-  var grid=sec.querySelector('.sr-grid');
-  if(grid){
-   sec.dataset.filled='1';
-   grid.innerHTML=window.SHOROUK_GALLERY.map(function(g){
-    var src=(window.SHOROUK_PHOTOS||{})[g.id]||'';
-    var msg=encodeURIComponent('السلام عليكم، عايز أسأل عن الصورة دي من معرض مركز الشروق: '+g.name);
-    return '<article class="sr-card"><div class="sr-photo"><img src="'+src+'" alt="'+g.name+'" loading="lazy"></div><div class="sr-body"><h3 class="sr-name">'+g.name+'</h3><a class="sr-wa" href="https://wa.me/201005552959?text='+msg+'" target="_blank" rel="noopener noreferrer">اسأل عن الصورة دي</a></div></article>';
-   }).join('');
-  }
- }
- if(!hero||!sec)setTimeout(shoroukExtras,400);
-}
-window.addEventListener('load',function(){setTimeout(shoroukExtras,100)});
-</script><script>
-window.SHOROUK_BANNER=[
-{t:'العروض',x:'تابع عروض مركز الشروق هنا',k:'n1'},
-{t:'آخر الأخبار',x:'جديد المنتجات والخدمات أول بأول',k:'t1'}
-];
-function shoroukBanner(){
- var hero=document.querySelector('.sr-hero');
- if(hero&&!document.getElementById('srTopBanner')){
-  var P=window.SHOROUK_PHOTOS||{};
-  var d=document.createElement('section');d.className='sr-topbanner';d.id='srTopBanner';d.setAttribute('aria-label','العروض وآخر الأخبار');
-  d.innerHTML='<div class="sr-topbanner-track">'+window.SHOROUK_BANNER.map(function(b){var src=P[b.k]||'';return '<article class="sr-topbanner-slide"><img src='+src+' alt='+b.t+' loading="lazy"><div class="sr-topbanner-text"><h2>'+b.t+'</h2><p>'+b.x+'</p></div></article>';}).join('')+'</div>';
-  hero.parentNode.insertBefore(d,hero);
- }
- if(!hero)setTimeout(shoroukBanner,400);
-}
-window.addEventListener('load',function(){setTimeout(shoroukBanner,100)});
-</script></body></html>
+<body class="sr-root">
+<a class="skip" href="#catalog">تخطى للمنتجات</a>
 
+<header class="hdr" id="top">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="مركز الشروق للدعاية والإعلان — الرئيسية">
+      <img id="brandLogo" alt="شعار مركز الشروق" width="42" height="42">
+      <span class="brand-txt"><strong>مركز الشروق</strong><small>للدعاية والإعلان</small></span>
+    </a>
+    <div class="hdr-act">
+      <a class="btn btn-call" href="tel:01000807171" aria-label="اتصل على 01000807171">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8z"/></svg>
+        <span class="hide-sm">اتصل</span>
+      </a>
+      <button class="btn btn-cart" id="openCart" type="button" aria-label="سلة الطلب">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h-2l-1 2H2v2h1.4l2.1 8.4c.2.9 1 1.6 1.9 1.6h8.3c.9 0 1.7-.6 1.9-1.5l1.8-6.5H6.1L5.6 6H7V4zm1.5 16a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm8 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>
+        <span class="cart-badge" id="cartCount" hidden>0</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="findbar">
+    <div class="find-in">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 3.9 10.6l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg>
+      <input id="q" type="search" placeholder="ابحث: مج، درع، أجندة، شنطة…" aria-label="ابحث عن منتج" autocomplete="off" enterkeyhint="search">
+      <button class="q-clear" id="qClear" type="button" aria-label="مسح البحث" hidden>&times;</button>
+    </div>
+    <label class="sel" for="price">
+      <span class="sr-only">فلتر السعر</span>
+      <select id="price">
+        <option value="all">كل الأسعار</option>
+        <option value="lt100">أقل من 100 جنيه</option>
+        <option value="100to200">من 100 لـ 200</option>
+        <option value="gt200">أكثر من 200</option>
+        <option value="ask">حسب الطلب</option>
+      </select>
+    </label>
+  </div>
+</header>
+
+<main>
+  <section class="hero sr-hero" aria-label="مركز الشروق للدعاية والإعلان">
+    <h1>مركز الشروق للدعاية والإعلان</h1>
+    <p class="sr-tag">طباعة، ليزر، هدايا، وأكتر</p>
+    <div class="sr-cta">
+      <a class="sr-wa" data-wa="hero" href="#">اطلب على واتساب</a>
+      <a class="sr-call" href="#catalog">شوف المنتجات</a>
+    </div>
+    <p class="hero-note">الطلب من الموقع عليه خصم &bull; أسعار خاصة للكميات</p>
+  </section>
+
+  <div class="trust">
+    <ul>
+      <li>السعر شامل التصميم والطباعة</li>
+      <li>حفر فايبر ليزر على المعادن والخامات</li>
+      <li>منتجات خشب من تصنيعنا</li>
+    </ul>
+  </div>
+
+  <section class="wrap offers" id="offers" aria-labelledby="offers-h">
+    <div class="offers-card">
+      <div class="offers-txt">
+        <p class="kicker">عروض آخر السنة</p>
+        <h2 id="offers-h">2027 على الأبواب</h2>
+        <p class="offers-sub">أجندات ونتايج السنة الجديدة جاهزة، والطلب من الموقع عليه خصم وأسعار خاصة للكميات.</p>
+        <div class="cd" id="countdown" aria-live="off">
+          <div class="cd-u"><b id="cdD">0</b><span>يوم</span></div>
+          <div class="cd-u"><b id="cdH">0</b><span>ساعة</span></div>
+          <div class="cd-u"><b id="cdM">0</b><span>دقيقة</span></div>
+          <div class="cd-u"><b id="cdS">0</b><span>ثانية</span></div>
+        </div>
+        <div class="offers-act">
+          <a class="btn btn-primary" href="#notebooks">أجندات 2027</a>
+          <a class="btn btn-ghost" href="#wood">نتايج 2027</a>
+        </div>
+      </div>
+      <div class="offers-art" aria-hidden="true">
+        <img id="offersImg" alt="" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+  <section class="wrap about" id="about" aria-labelledby="about-h">
+    <h2 id="about-h">عن مركز الشروق</h2>
+    <p>مركز الشروق للدعاية والإعلان.. البيت لكل ما هو مطبوع. عندنا مكن ليزر بنستخدمه في قص الأخشاب وصناعة منتجات خشبية كتيرة. عندنا مكن فايبر ليزر بنستخدمه في الحفر على المنتجات، تقريبا بيحفر على كل الخامات والمعادن. عندنا طباعة مائي وديجيتال. عندنا طباعة بنر أو لوحات إعلانية بكل أنواعها. دروع تكريم خشب وكريستال وقطيفة. استاند مكتب كريستال وذهبي وخشب. قسم خاص للتصاميم. وبنقدم خدمات تانية لما بعد الطباعة.</p>
+  </section>
+
+  <section class="wrap catalog" id="catalog" aria-labelledby="catalog-h">
+    <div class="catalog-head">
+      <h2 id="catalog-h">منتجاتنا</h2>
+      <p class="result-count" id="resultCount" role="status" aria-live="polite"></p>
+    </div>
+    <nav class="chips" id="chips" aria-label="فلتر الأقسام"></nav>
+    <div id="sections"></div>
+    <div class="empty" id="emptyState" hidden>
+      <p><b>مفيش منتج بالاسم ده.</b></p>
+      <p>جرّب كلمة تانية، أو اسألنا على واتساب وإحنا نقولك المتاح.</p>
+      <a class="btn btn-wa" data-wa="search" href="#">اسأل على واتساب</a>
+    </div>
+  </section>
+
+  <section class="wrap works" id="works" aria-labelledby="works-h">
+    <div class="sec-head">
+      <h2 id="works-h">أعمالنا</h2>
+      <p class="sec-sub">شغل حقيقي من المركز: حفر أسماء، طباعة لوجوهات، وطقم ترمس بشعار مدرسة. اضغط على أي صورة واسأل عنها.</p>
+    </div>
+    <div class="works-grid" id="worksGrid"></div>
+  </section>
+
+  <section class="wrap reviews" id="reviews" aria-labelledby="reviews-h">
+    <div class="reviews-card">
+      <svg class="quote" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.6 6C6.5 7.6 4.6 10.4 4.6 13.6c0 2.6 1.5 4.4 3.7 4.4 1.9 0 3.3-1.4 3.3-3.2 0-1.8-1.2-3-2.9-3-.3 0-.6 0-.8.1.4-1.4 1.6-2.7 3.2-3.6L9.6 6zm8.3 0c-3.1 1.6-5 4.4-5 7.6 0 2.6 1.5 4.4 3.7 4.4 1.9 0 3.3-1.4 3.3-3.2 0-1.8-1.2-3-2.9-3-.3 0-.6 0-.8.1.4-1.4 1.6-2.7 3.2-3.6L17.9 6z"/></svg>
+      <h2 id="reviews-h">آراء عملائنا</h2>
+      <p>بنبدأ نجمع آراء اللي اتعاملوا معانا على الموقع. لو طلبت مننا قبل كده، ابعتلنا رأيك في رسالة على واتساب، وهننشره هنا باسمك بعد موافقتك.</p>
+      <div class="reviews-act">
+        <a class="btn btn-wa" data-wa="review" href="#">ابعت رأيك على واتساب</a>
+        <a class="btn btn-ghost" href="https://www.facebook.com/AlshorokCenter1515" target="_blank" rel="noopener">صفحتنا على فيسبوك</a>
+      </div>
+      <p class="reviews-note">مفيش تقييمات منشورة لحد الآن.</p>
+    </div>
+  </section>
+
+  <section class="wrap design" id="design" aria-labelledby="design-h">
+    <div class="sec-head">
+      <h2 id="design-h">اطلب تصميم خاص</h2>
+      <p class="sec-sub">اكتب تفاصيل الشغل اللي محتاجه، والرسالة توصلنا على واتساب جاهزة بالتفاصيل. لو عندك لوجو أو تصميم جاهز، ابعته في نفس المحادثة.</p>
+    </div>
+    <form class="dform" id="designForm" novalidate>
+      <div class="row">
+        <label class="field">
+          <span>نوع الشغل</span>
+          <select id="fType" required>
+            <option value="">اختر النوع</option>
+            <option>مج</option>
+            <option>درع تكريم</option>
+            <option>منتج خشب</option>
+            <option>أجندة 2027</option>
+            <option>ترمس / ولاعة / ميدالية / قلم</option>
+            <option>ستاند مكتب</option>
+            <option>طباعة (بنر / لوحة / خامات ورق)</option>
+            <option>طباعة شنط قماش</option>
+            <option>حاجة تانية</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>الكمية</span>
+          <input id="fQty" type="number" min="1" step="1" inputmode="numeric" placeholder="مثال: 25">
+        </label>
+      </div>
+      <div class="row">
+        <label class="field">
+          <span>المقاس أو الحجم</span>
+          <input id="fSize" type="text" placeholder="مثال: A4 / مج عادي / 30×40">
+        </label>
+        <label class="field">
+          <span>محتاجه امتى؟ (اختياري)</span>
+          <input id="fWhen" type="text" placeholder="مثال: قبل 20 ديسمبر">
+        </label>
+      </div>
+      <label class="field">
+        <span>الاسم أو النص المطلوب (لو فيه حفر)</span>
+        <input id="fText" type="text" placeholder="مثال: اسم أحمد محمد + شعار الشركة">
+      </label>
+      <label class="field">
+        <span>تفاصيل التصميم</span>
+        <textarea id="fNotes" rows="3" placeholder="الألوان، الشكل، المناسبة، أي حاجة تحبها في التصميم"></textarea>
+      </label>
+      <label class="field">
+        <span>اسمك أو اسم الجهة (اختياري)</span>
+        <input id="fName" type="text" placeholder="مثال: شركة النور / أ. محمد">
+      </label>
+      <p class="form-err" id="fErr" hidden>اختار نوع الشغل الأول.</p>
+      <button class="btn btn-wa btn-lg" type="submit">ابعت الطلب على واتساب</button>
+      <p class="form-note">الرسالة بتتفتح في واتساب على 01005552959 وممكن تعدلها قبل الإرسال.</p>
+    </form>
+  </section>
+
+  <section class="wrap contact" id="contact" aria-labelledby="contact-h">
+    <div class="sec-head">
+      <h2 id="contact-h">توصل لنا</h2>
+      <p class="sec-sub">الفيوم، منشية البكري، ٩ شارع المشير أحمد إسماعيل، بجوار موقف بني سويف.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="map-wrap">
+        <iframe id="mapFrame" title="موقع مركز الشروق على الخريطة" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <noscript><a href="https://www.google.com/maps/search/?api=1&amp;query=%D9%85%D8%B1%D9%83%D8%B2+%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D9%82+%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85+%D9%85%D9%86%D8%B4%D9%8A%D8%A9+%D8%A7%D9%84%D8%A8%D9%83%D8%B1%D9%8A">افتح الموقع على خرائط جوجل</a></noscript>
+      </div>
+      <div class="contact-card">
+        <h3>كلمنا قبل ما تيجى</h3>
+        <p>اسألنا على المتاح والمواعيد ونجهزلك طلبك، عشان تستلمه من غير انتظار.</p>
+        <ul class="contact-list">
+          <li><b>واتساب الطلبات</b><a href="https://wa.me/201005552959" target="_blank" rel="noopener">01005552959</a></li>
+          <li><b>اتصال</b><a href="tel:01000807171">01000807171</a></li>
+          <li><b>العنوان</b><span>الفيوم، منشية البكري، ٩ شارع المشير أحمد إسماعيل، بجوار موقف بني سويف</span></li>
+        </ul>
+        <div class="contact-act">
+          <a class="btn btn-wa" href="https://wa.me/201005552959" target="_blank" rel="noopener">واتساب</a>
+          <a class="btn btn-primary" href="tel:01000807171">اتصل دلوقتي</a>
+          <a class="btn btn-ghost" id="dirsLink" href="https://www.google.com/maps/search/?api=1&amp;query=%D9%85%D8%B1%D9%83%D8%B2+%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D9%82+%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85+%D9%85%D9%86%D8%B4%D9%8A%D8%A9+%D8%A7%D9%84%D8%A8%D9%83%D8%B1%D9%8A" target="_blank" rel="noopener">افتح الخريطة</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot-name">مركز الشروق للدعاية والإعلان — البيت لكل ما هو مطبوع</p>
+  <p class="foot-links">
+    <a href="https://wa.me/201005552959" target="_blank" rel="noopener">واتساب</a>
+    <a href="tel:01000807171">اتصل</a>
+    <a href="https://www.facebook.com/AlshorokCenter1515" target="_blank" rel="noopener">فيسبوك</a>
+    <a href="https://www.instagram.com/alshrwq.centre/" target="_blank" rel="noopener">إنستجرام</a>
+  </p>
+  <p class="credit">By Mahmoud Mohamed</p>
+</footer>
+
+<a class="fab fab-wa" data-wa="fab" href="#" aria-label="اطلب على واتساب">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.5.7.7-2.4-.2-.4A8 8 0 0 1 12 4zm-3.3 4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2s.8 2.2 1 2.4c.2.2 1.6 2.5 3.9 3.4 1.9.7 2.3.6 2.7.6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.5-.3l-1.6-.8c-.2-.1-.4-.1-.5.1l-.6.8c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.2-.7-.7-1.1-1.5-1.2-1.7-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.3-.4-.5-.4h-.3z"/></svg>
+</a>
+<button class="fab fab-cart" id="fabCart" type="button" hidden>
+  <span>السلة</span><b id="fabTotal">0</b>
+</button>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="cart" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-h" aria-hidden="true">
+  <div class="cart-top">
+    <h2 id="cart-h">سلة الطلب</h2>
+    <button class="icon-x" id="closeCart" type="button" aria-label="اقفل السلة">&times;</button>
+  </div>
+  <div class="cart-body" id="cartBody"></div>
+  <div class="cart-foot" id="cartFoot" hidden></div>
+</aside>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="صورة المنتج">
+  <button class="lb-x" id="lbClose" type="button" aria-label="اقفل الصورة">&times;</button>
+  <img id="lbImg" alt="">
+  <p class="lb-cap" id="lbCap"></p>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="./app.js"></script>
+</body>
+</html>
