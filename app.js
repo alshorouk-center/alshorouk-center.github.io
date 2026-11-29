@@ -37,7 +37,7 @@
     return null;
   }
   function photoOf(p) { return (p && p.photo && PHOTOS[p.photo]) ? PHOTOS[p.photo] : ''; }
-  function productLink(id) { return BASE + '#p-' + id; }
+  function productLink(id) { var p = productById(id); return (p && p.photo && PHOTOS[p.photo]) ? BASE + 'img/' + p.photo + '.jpg' : BASE + '#p-' + id; }
   function priceLine(p) {
     return p.price ? money(p.price) + ' جنيه' + (p.unit ? ' ' + p.unit : '') : 'اسأل عن السعر';
   }
@@ -125,7 +125,7 @@
   function askText(p) {
     return 'السلام عليكم مركز الشروق،\nعايز أسأل عن: ' + p.name +
       (p.price ? '\nالسعر: ' + money(p.price) + ' جنيه' + (p.unit ? ' ' + p.unit : '') : '\n(السعر مش محدد على الموقع)') +
-      '\nاللينك: ' + productLink(p.id);
+      '\nصورة المنتج: ' + productLink(p.id);
   }
 
   function renderCatalog() {
